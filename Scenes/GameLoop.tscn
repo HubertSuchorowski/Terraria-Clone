@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://btx53ymxy75cj"]
+
+[ext_resource type="PackedScene" uid="uid://di6pilqfqk4p8" path="res://Scenes/Otherworld.tscn" id="1_b7xuu"]
+[ext_resource type="PackedScene" uid="uid://0thr84u84ia3" path="res://Scenes/Player.tscn" id="2_ugm1p"]
+
+[node name="GameLoop" type="Node2D"]
+
+[node name="Otherworld" parent="." instance=ExtResource("1_b7xuu")]
+
+[node name="Player" parent="." instance=ExtResource("2_ugm1p")]
+position = Vector2(195, 66)

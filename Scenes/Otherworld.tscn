@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3 uid="uid://di6pilqfqk4p8"]
+
+[ext_resource type="Texture2D" uid="uid://mucrn2chfxwk" path="res://Assets/Backgrounds/Splash_9_0.png" id="1_pd5vl"]
+[ext_resource type="Texture2D" uid="uid://v4he3adjgc3" path="res://icon.svg" id="2_k6otg"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pd5vl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k6otg"]
+size = Vector2(9.585, 20)
+
+[node name="Otherworld" type="Node2D"]
+
+[node name="Splash90" type="Sprite2D" parent="."]
+position = Vector2(960, 540)
+texture = ExtResource("1_pd5vl")
+
+[node name="Platfroma" type="Node2D" parent="."]
+scale = Vector2(100, 10)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Platfroma"]
+physics_material_override = SubResource("PhysicsMaterial_pd5vl")
+
+[node name="Sprite2D" type="Sprite2D" parent="Platfroma/StaticBody2D"]
+position = Vector2(8.31, 92.5)
+scale = Vector2(0.260703, 0.385156)
+texture = ExtResource("2_k6otg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platfroma/StaticBody2D"]
+position = Vector2(9.59, 87.1)
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_k6otg")
